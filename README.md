@@ -9,7 +9,7 @@ My personal lab for practicing system administration and security on both Linux 
 | Ubuntu | Everyday Linux practice |
 | Ubuntu Server | Self-hosted VPN, firewall, and PatchMon |
 | Kali Linux | Security testing tools |
-| Windows Server | Active Directory domain controller ([see AD lab](https://github.com/22ihilton/active-directory-lab)) |
+| Windows Server 2025 | Active Directory domain controller ([see AD lab](https://github.com/22ihilton/active-directory-lab)) |
 
 All of them run on a single hypervisor host.
 
